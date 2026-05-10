@@ -134,4 +134,4 @@ Identify delivery delays, on-time delivery rates, and logistic gaps.
 
 📚 Summary
 
-The E-Commerce Dashboard offers a high-level and detailed view of sales and customer data, turning raw information into strategic insights that are visually easy to understand and explore. This project is ideal for demonstration of data analysis + visualization + business intelligence.
+The E-Commerce Dashboard offers a high-level and detailed view of sales and customer data, turning raw information into strategic insights that are visually easy to understand and explore. This project is ideal for demonstration of data analysis + visualization + business intelligence....
