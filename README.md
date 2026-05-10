@@ -1,7 +1,6 @@
 Here’s a complete README you can use for your ecommerce_analysis/dashboard project in your GitHub repo:
 
-📊 E-Commerce Dashboard & Analytics
-
+-E-Commerce Dashboard & Analytics
 A data-driven E-Commerce Analysis Dashboard that visualizes sales trends, customer behavior, regional performance, and product insights using interactive dashboards and analytics.
 
 This dashboard is part of the ecommerce_analysis project and is designed for exploratory analysis of e-commerce data, helping businesses understand performance, patterns, and opportunities from order and transaction data.
@@ -9,7 +8,6 @@ This dashboard is part of the ecommerce_analysis project and is designed for exp
 🧠 Project Overview
 
 The E-Commerce Dashboard collates raw e-commerce datasets and transforms them into meaningful visualizations and analytics, including:
-
 ✔ Sales performance by region
 ✔ Monthly and customer sales trends
 ✔ Product category performance
@@ -18,11 +16,9 @@ The E-Commerce Dashboard collates raw e-commerce datasets and transforms them in
 ✔ Correlation and patterns of product associations
 
 This project helps stakeholders visualize and interpret complex data to make informed decisions.
-
 📁 Dashboard Contents
 
 The dashboard/ directory typically includes:
-
 dashboard/
 ├── notebooks/                 # Jupyter notebooks for analysis
 ├── reports/                  # Generated output & visuals
